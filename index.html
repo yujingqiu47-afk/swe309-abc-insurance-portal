@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ABC Insurance Logistics Cloud Portal</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #eef3f8;
+        --panel: #ffffff;
+        --ink: #1d2733;
+        --muted: #5c6b7a;
+        --blue: #155d9c;
+        --line: #d8e2ec;
+        --green: #167145;
+        --green-bg: #e8f6ee;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      header {
+        background: var(--blue);
+        color: white;
+        padding: 28px 40px;
+      }
+
+      header h1 {
+        margin: 0 0 6px;
+        font-size: 30px;
+      }
+
+      header p {
+        margin: 0;
+        font-size: 16px;
+        opacity: 0.92;
+      }
+
+      main {
+        width: min(1040px, calc(100% - 32px));
+        margin: 28px auto;
+      }
+
+      .status {
+        background: var(--green-bg);
+        border: 1px solid #9fd2b6;
+        color: var(--green);
+        padding: 14px 16px;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+
+      .module {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+        min-height: 128px;
+      }
+
+      .module h2 {
+        margin: 0 0 8px;
+        color: var(--blue);
+        font-size: 18px;
+      }
+
+      .module p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.45;
+        font-size: 14px;
+      }
+
+      .workflow {
+        margin-top: 18px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+      }
+
+      .workflow h2 {
+        margin: 0 0 12px;
+        color: var(--blue);
+        font-size: 20px;
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+      }
+
+      .step {
+        border: 1px solid var(--line);
+        padding: 12px;
+        min-height: 82px;
+        background: #fafcff;
+      }
+
+      .step strong {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--ink);
+      }
+
+      .step span {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.35;
+      }
+
+      footer {
+        width: min(1040px, calc(100% - 32px));
+        margin: 0 auto 28px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      @media (max-width: 820px) {
+        header {
+          padding: 24px 20px;
+        }
+
+        .grid,
+        .steps {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>ABC Insurance SDN BHD</h1>
+      <p>Cloud Logistics Migration Service Portal</p>
+    </header>
+
+    <main>
+      <section class="status">
+        Status: Service is running successfully on cloud infrastructure.
+      </section>
+
+      <section class="grid" aria-label="Business modules">
+        <article class="module">
+          <h2>Incoming Mail Sorting</h2>
+          <p>Registers physical mail received from branches and prepares it for scanning and routing.</p>
+        </article>
+
+        <article class="module">
+          <h2>Signed Policy Digitisation</h2>
+          <p>Tracks signed policy documents after scanning so they can be stored and retrieved digitally.</p>
+        </article>
+
+        <article class="module">
+          <h2>Claim Evidence Routing</h2>
+          <p>Routes original medical bills, police reports, and supporting claim evidence to the right department.</p>
+        </article>
+
+        <article class="module">
+          <h2>Document Inventory Tracking</h2>
+          <p>Monitors physical and digital document movement across headquarters and branch locations.</p>
+        </article>
+
+        <article class="module">
+          <h2>Logistics Operations</h2>
+          <p>Supports routing status, branch queues, and logistics performance for document handling.</p>
+        </article>
+
+        <article class="module">
+          <h2>Insurance Claims Management</h2>
+          <p>Connects digitised evidence with claim processing workflows for faster decision-making.</p>
+        </article>
+      </section>
+
+      <section class="workflow" aria-label="Migration workflow">
+        <h2>Cloud Migration Workflow</h2>
+        <div class="steps">
+          <div class="step">
+            <strong>1. Receive</strong>
+            <span>Mail, policies, bills, reports, and claim evidence arrive from branches.</span>
+          </div>
+          <div class="step">
+            <strong>2. Sort</strong>
+            <span>Documents are classified by branch, claim type, urgency, and department.</span>
+          </div>
+          <div class="step">
+            <strong>3. Digitise</strong>
+            <span>Physical records are scanned and indexed for cloud storage.</span>
+          </div>
+          <div class="step">
+            <strong>4. Route</strong>
+            <span>Evidence is routed to claims, HR, procurement, or logistics teams.</span>
+          </div>
+          <div class="step">
+            <strong>5. Analyse</strong>
+            <span>Routing logs and document volumes are analysed for operational improvement.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      SWE309 Practical Cloud Deployment Evidence - Azure App Service
+    </footer>
+  </body>
+</html>
